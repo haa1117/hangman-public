@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+  <title id="t">Hangman platform overview</title>
+  <desc id="d">One Hangman game design delivered as a touch Mobile app and a remote-controlled Android TV app, sharing rules and content while differing in input, architecture and services.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12052a"/>
+      <stop offset="1" stop-color="#1d0a40"/>
+    </linearGradient>
+    <style>
+      text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #efe6ff; }
+      .h { font-size: 26px; font-weight: 700; }
+      .k { font-size: 13px; fill: #b79df0; letter-spacing: 1.5px; font-weight: 700; }
+      .b { font-size: 16px; }
+      .s { font-size: 14px; fill: #c7b5ee; }
+      .mob { fill: #123a47; stroke: #2fb8a8; stroke-width: 2; }
+      .tv  { fill: #3a2414; stroke: #d9822b; stroke-width: 2; }
+      .sh  { fill: #2b1660; stroke: #8a62e6; stroke-width: 2; }
+      .cl  { fill: #35300f; stroke: #e6c32f; stroke-width: 1.5; }
+      .arrow { stroke: #8a62e6; stroke-width: 2; fill: none; marker-end: url(#a); }
+    </style>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a62e6"/></marker>
+  </defs>
+  <rect width="1200" height="560" rx="16" fill="url(#bg)"/>
+  <text x="40" y="52" class="h">Hangman: one game, two interaction environments</text>
+  <text x="40" y="78" class="s">Both apps are Flutter / Dart and share a Play listing. The Mobile app was ported from the TV app.</text>
+
+  <rect x="40" y="110" width="340" height="290" rx="12" class="mob"/>
+  <text x="60" y="140" class="k">MOBILE APP</text>
+  <text x="60" y="168" class="b">Portrait · touch-first</text>
+  <text x="60" y="196" class="b">Pure-Dart game rules, unit tested</text>
+  <text x="60" y="224" class="b">Round survives a killed process</text>
+  <text x="60" y="252" class="b">Leaderboard sync + claimed player ID</text>
+  <text x="60" y="280" class="b">Ad mediation, unified billing</text>
+  <text x="60" y="308" class="b">Push, in-app update, ATT (iOS)</text>
+  <text x="60" y="336" class="b">20 interface languages</text>
+  <text x="60" y="364" class="s">Android project also contains an iOS target</text>
+
+  <rect x="430" y="110" width="340" height="290" rx="12" class="sh"/>
+  <text x="450" y="140" class="k">SHARED PRODUCT DESIGN</text>
+  <text x="450" y="168" class="b">9 categories × 4 difficulty tiers</text>
+  <text x="450" y="196" class="b">Easy · Medium · Hard · Kids · Timed</text>
+  <text x="450" y="224" class="b">Hints: daily free + bundles</text>
+  <text x="450" y="252" class="b">Category unlocks (3 free)</text>
+  <text x="450" y="280" class="b">Local pass-and-play, 2 to 6 players</text>
+  <text x="450" y="308" class="b">Local leaderboard</text>
+  <text x="450" y="336" class="b">Revive by rewarded ad</text>
+  <text x="450" y="364" class="s">Same product IDs and application ID</text>
+
+  <rect x="820" y="110" width="340" height="290" rx="12" class="tv"/>
+  <text x="840" y="138" class="k">ANDROID TV APP</text>
+  <text x="840" y="168" class="b">Landscape · Leanback launcher</text>
+  <text x="840" y="196" class="b">D-pad focus on every control</text>
+  <text x="840" y="224" class="b">26-key on-screen keyboard grid</text>
+  <text x="840" y="252" class="b">Explicit focus links, key memory</text>
+  <text x="840" y="280" class="b">Throttled focus / remote analytics</text>
+  <text x="840" y="308" class="b">Native low-latency sound effects</text>
+  <text x="840" y="336" class="b">Unity Ads, native category billing</text>
+  <text x="840" y="364" class="s">Game logic inline in the screen state</text>
+
+  <path d="M430 255 H380" class="arrow"/>
+  <path d="M770 255 H820" class="arrow"/>
+
+  <rect x="40" y="430" width="1120" height="100" rx="12" class="cl"/>
+  <text x="60" y="460" class="k">SERVICES (BOTH)</text>
+  <text x="60" y="490" class="b">Firebase Analytics · Play Billing · local persistence</text>
+  <text x="60" y="514" class="s">Mobile adds Auth, Firestore, Messaging, Crashlytics and Performance.</text>
+</svg>
